@@ -1,0 +1,156 @@
+/* Reset some basic styles */
+body, h1, h2, h3, p, ul, li, button {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.home-container {
+  background-color: #fff8f0;
+  color: #333;
+  padding: 0 1rem;
+}
+
+.hero {
+  background: linear-gradient(to right, #ff6f61, #ffb347);
+  color: #fff;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero h3 {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.cta-buttons {
+  margin-top: 2rem;
+}
+
+.cta-buttons button {
+  margin: 0 10px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  background-color: #fff;
+  color: #ff6f61;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cta-buttons button:hover {
+  background-color: #ffe3db;
+}
+
+.about-preview,
+.menu-preview,
+.franchise,
+.testimonials {
+  padding: 3rem 1rem;
+  text-align: center;
+  background-color: #fff;
+  margin-top: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.about-preview h2,
+.menu-preview h2,
+.franchise h2,
+.testimonials h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ff6f61;
+}
+
+.about-preview p,
+.franchise p,
+.testimonials p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.about-preview button,
+.menu-preview button,
+.franchise button {
+  background-color: #ff6f61;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.about-preview button:hover,
+.menu-preview button:hover,
+.franchise button:hover {
+  background-color: #e45a4d;
+}
+
+.menu-preview ul {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+}
+
+.menu-preview li {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.specialties {
+  background: #fff0e6;
+  padding: 1rem 0;
+  margin: 2rem 0;
+  font-weight: bold;
+  color: #d35400;
+  font-size: 1.1rem;
+}
+
+footer {
+  background-color: #222;
+  color: #eee;
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+footer p {
+  margin: 0.5rem 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero h3 {
+    font-size: 1rem;
+  }
+
+  .cta-buttons button {
+    margin-top: 10px;
+    display: block;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about-preview,
+  .menu-preview,
+  .franchise,
+  .testimonials {
+    padding: 2rem 1rem;
+  }
+}

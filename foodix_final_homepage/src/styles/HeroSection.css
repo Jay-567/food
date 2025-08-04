@@ -1,0 +1,144 @@
+/* HeroSection.css */
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: #fff;
+  padding: 0;
+  margin: 0;
+  z-index: 1;
+}
+
+.hero-bg-img {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-bg-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  z-index: 2;
+  padding: 0 20px;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #fff;
+}
+
+.hero-title span {
+  color: #ff4d4f;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  color: #eee;
+}
+
+.cta-buttons {
+  margin-top: 2rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #ff4d4f;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #e04345;
+}
+
+.btn-secondary {
+  background-color: #fff;
+  color: #ff4d4f;
+  border: 2px solid #ff4d4f;
+}
+
+.btn-secondary:hover {
+  background-color: #ff4d4f;
+  color: #fff;
+}
+
+.hero-image {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40%;
+  max-width: 600px;
+  z-index: 3;
+}
+
+.hero-image img.panipuri {
+  width: 100%;
+  object-fit: contain;
+}
+
+/* Floating Elements */
+.scene.element {
+  position: absolute;
+  z-index: 1;
+}
+
+.el-one {
+  top: 10%;
+  left: 5%;
+}
+
+.el-two {
+  top: 15%;
+  right: 10%;
+}
+
+.el-three {
+  bottom: 20%;
+  left: 8%;
+}
+
+.el-four {
+  top: 25%;
+  right: 15%;
+}
+
+.el-five {
+  bottom: 10%;
+  left: 20%;
+}
+
+.el-six {
+  top: 30%;
+  right: 5%;
+}
+
+/* Animation support (from animate.css or WOW.js) */
+.wow {
+  visibility: hidden;
+}
